@@ -1,0 +1,94 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Başlangıç",
+      "director": "Christopher Nolan",
+      "year": 2010,
+      "genre": ["Bilim Kurgu", "Gerilim"],
+      "rating": 8.8,
+      "description": "Rüya paylaşımı teknolojisini kullanarak kurumsal sırları çalan bir hırsız, bir CEO'nun zihnine bir fikir yerleştirme görevi alır."
+    },
+    {
+      "id": 2,
+      "title": "Baba",
+      "director": "Francis Ford Coppola",
+      "year": 1972,
+      "genre": ["Suç", "Drama"],
+      "rating": 9.2,
+      "description": "Yaşlanan bir mafya babası, gizli imparatorluğunun kontrolünü gönülsüz oğluna devretmek zorunda kalır."
+    },
+    {
+      "id": 3,
+      "title": "Kara Şövalye",
+      "director": "Christopher Nolan",
+      "year": 2008,
+      "genre": ["Aksiyon", "Suç", "Drama"],
+      "rating": 9.0,
+      "description": "Joker adlı psikopat bir suç dehası, Gotham City'de kaos yaratırken, Batman ahlaki sınırlarını test ederek onu durdurmaya çalışır."
+    },
+    {
+      "id": 4,
+      "title": "Forrest Gump",
+      "director": "Robert Zemeckis",
+      "year": 1994,
+      "genre": ["Drama", "Romantik"],
+      "rating": 8.8,
+      "description": "Düşük IQ'lu ama iyi kalpli Forrest Gump, 20. yüzyılın önemli olaylarını yaşarken, hayatının aşkını kazanmaya çalışır."
+    },
+    {
+      "id": 5,
+      "title": "Dövüş Kulübü",
+      "director": "David Fincher",
+      "year": 1999,
+      "genre": ["Drama"],
+      "rating": 8.8,
+      "description": "Uykusuzluk çeken ve hayatı sıradan olan bir adam, karizmatik bir sabun satıcısıyla tanıştıktan sonra dövüş kulübü kurar."
+    },
+    {
+      "id": 6,
+      "title": "Yüzüklerin Efendisi: Kralın Dönüşü",
+      "director": "Peter Jackson",
+      "year": 2003,
+      "genre": ["Fantastik", "Macera"],
+      "rating": 9.0,
+      "description": "Gandalf ve Aragorn, Sauron'un ordularına karşı Gondor'un son kalesini savunurken, Frodo ve Sam Mordor'a doğru yol alır."
+    },
+    {
+      "id": 7,
+      "title": "Matrix",
+      "director": "Lana & Lilly Wachowski",
+      "year": 1999,
+      "genre": ["Bilim Kurgu", "Aksiyon"],
+      "rating": 8.7,
+      "description": "Bir bilgisayar korsanı, gerçekliğin aslında insanları kontrol etmek için yaratılmış bir simülasyon olduğunu keşfeder."
+    },
+    {
+      "id": 8,
+      "title": "Piyanist",
+      "director": "Roman Polanski",
+      "year": 2002,
+      "genre": ["Biyografi", "Drama", "Savaş"],
+      "rating": 8.5,
+      "description": "II. Dünya Savaşı sırasında Varşova Gettosu'nda hayatta kalmaya çalışan Polonyalı bir Yahudi piyanistin hikayesi."
+    },
+    {
+      "id": 9,
+      "title": "Cennetin Krallığı",
+      "director": "Ridley Scott",
+      "year": 2005,
+      "genre": ["Tarih", "Savaş", "Drama"],
+      "rating": 7.2,
+      "description": "Haçlı seferleri sırasında Kudüs'te geçen, genç bir demircinin şövalyeye dönüşüm hikayesi."
+    },
+    {
+      "id": 10,
+      "title": "Parazit",
+      "director": "Bong Joon Ho",
+      "year": 2019,
+      "genre": ["Komedi", "Drama", "Gerilim"],
+      "rating": 8.6,
+      "description": "Fakir bir aile, zengin bir ailenin evine sızmak için hileli yollar bulur, ancak beklenmedik sonuçlarla karşılaşır."
+    }
+  ]
+}
